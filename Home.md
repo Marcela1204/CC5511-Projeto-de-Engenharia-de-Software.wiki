@@ -28,8 +28,8 @@ O problema apresentado envolve a
 
 ## Metodologia
 ### Entregas
-1. Modelagem do processo de negócio
-2. Requisitos de Software e Protótipo
+1. [Modelagem do processo de negócio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/Entrega-1-%E2%80%90-Modelagem-do-Processo-de-Neg%C3%B3cio) 
+2. [Requisitos de Software e Protótipo](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/Entrega-2-%E2%80%90-Requisitos-de-Software-e-Prot%C3%B3tipos)
 3.
 4.
 
