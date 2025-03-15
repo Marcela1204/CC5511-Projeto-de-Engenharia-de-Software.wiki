@@ -71,8 +71,11 @@ Essas tecnologias não apenas acompanham os exercícios, mas também promovem:
 
 ## Objetivos
 ✅ Centralizar três aspectos essenciais para uma vida saudável: Treinamento físico, Alimentação e Suporte comunitário;  
+
 ✅ Desenvolver um Chatbot Inteligente que crie um plano de treino personalizado baseado nas necessidades e preferências do usuário e elabore um cardápio alimentar adaptado às metas e restrições individuais;  
-✅ Desenvolver um Fórum Interativo para espaço para compartilhamento de fotos e experiências e interação entre usuários, promovendo uma rede de apoio;  
+
+✅ Desenvolver um Fórum Interativo para espaço para compartilhamento de fotos e experiências e interação entre usuários, promovendo uma rede de apoio; 
+ 
 ✅ Tornar a solução acessível para todas as faixas de renda, incentivar hábitos saudáveis sem a barreira financeira e centralizar todas as ferramentas necessárias para um estilo de vida saudável em um único aplicativo.  
 <br>
 
@@ -92,4 +95,12 @@ Essas tecnologias não apenas acompanham os exercícios, mas também promovem:
 <br>
 
 ## Métodos
-#### Como o projeto foi desenvolvido?
+O projeto foi desenvolvido ao longo de quatro etapas:  
+1. **Modelo de Processo de Negócio**   
+2. **Requisitos de Sistema, Protótipo e Histórias de Usuário**  
+3. **Diagrama de Casos de Uso e Modelo de Domínio**  
+4. **Projeto de Arquitetura e Plano de Teste**  
+
+Durante o semestre, os alunos documentaram cada entrega e realizaram apresentações para demonstrar a construção dos modelos à professora.   
+
+---
