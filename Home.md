@@ -1,7 +1,10 @@
 <div align="center">
 
 # C.M.B. - CAFÉ, MUSCULAÇÃO E BISCOITO
-## PROJETO DE ENGENHARIA DE SOFTWARE
+## PROJETO DE ENGENHARIA DE SOFTWARE   
+![Logo do Projeto](/Imagens/C.M.B.jpg)
+
+
 
 </div>
 
