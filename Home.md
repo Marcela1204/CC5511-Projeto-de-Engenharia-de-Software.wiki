@@ -33,8 +33,6 @@ O problema apresentado envolve a
 3.
 4.
 
-[Marcela Nalesso](https://github.com/Marcela1204)
-
 ### Materiais Utilizados
 - 
 - 
@@ -42,5 +40,7 @@ O problema apresentado envolve a
 
 ### Métodos
 #### Como o projeto foi desenvolvido?
+
+### Conclusão
 
 
