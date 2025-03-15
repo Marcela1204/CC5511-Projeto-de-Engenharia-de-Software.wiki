@@ -2,7 +2,8 @@
 
 # C.M.B. - CAFÉ, MUSCULAÇÃO E BISCOITO  
 ## PROJETO DE ENGENHARIA DE SOFTWARE     
-![Logo](Imagens/C.M.B.jpg)  
+![image](https://github.com/user-attachments/assets/246c95b7-3064-4122-a6bc-5526c2426b59)
+
 
 </div>
 
