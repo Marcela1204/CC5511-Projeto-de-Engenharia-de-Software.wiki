@@ -77,14 +77,18 @@ Essas tecnologias não apenas acompanham os exercícios, mas também promovem:
 <br>
 
 ## Entregas
-1. [Modelagem do processo de negócio]() 
-2. [Requisitos de Software e Protótipo]()
-3.
-4.
-5.
-6.
-7.
-8.
+[1. Modelagem do Processo de Negócio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.-Modelagem-do-Processo-de-Neg%C3%B3cio)  
+[2. Processo de Software](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/2.-Processo-de-Software)  
+[3. Técnica de Coleta de Requisitos](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/3.-T%C3%A9cnica-de-Coleta-de-Requisitos)  
+[4. Requisitos Funcionais](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.-Requisitos-Funcionais)  
+[4.1. Requisitos Não Funcionais](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.1.-Requisitos-N%C3%A3o-Funcionais)  
+[4.2. Regras de negócio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.2.-Regras-de-neg%C3%B3cio)  
+[4.3. Stakeholders do software](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.3.-Stakeholders-do-software)  
+[4.4. Protótipo](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.4.-Prot%C3%B3tipo)  
+[5. História do Usuário](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/5.-Hist%C3%B3ria-do-Usu%C3%A1rio)  
+[6. Diagrama de Caso de Uso](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/6.-Diagrama-de-Caso-de-Uso)  
+[7. Modelagem de Domínio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/7.-Modelagem-de-Dom%C3%ADnio)  
+[8. Projeto de Arquitetura](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/8.-Projeto-de-Arquitetura)  
 <br>
 
 ## Métodos
