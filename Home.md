@@ -80,7 +80,7 @@ Essas tecnologias não apenas acompanham os exercícios, mas também promovem:
 <br>
 
 ## Entregas
-[1. Modelagem do Processo de Negócio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.-Modelagem-do-Processo-de-Neg%C3%B3cio)  
+[1. Modelagem do Processo de Negócio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.-Modelagem-do-Processo-de-Neg%C3%B3cio  
 [2. Processo de Software](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/2.-Processo-de-Software)  
 [3. Técnica de Coleta de Requisitos](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/3.-T%C3%A9cnica-de-Coleta-de-Requisitos)  
 [4. Requisitos Funcionais](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.-Requisitos-Funcionais)  
