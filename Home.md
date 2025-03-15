@@ -70,10 +70,10 @@ Essas tecnologias não apenas acompanham os exercícios, mas também promovem:
 <br>
 
 ## Objetivos
-* Centralizar três aspectos essenciais para uma vida saudável: Treinamento físico, Alimentação e Suporte comunitário;
-* Desenvolver um Chatbot Inteligente que crie um plano de treino personalizado baseado nas necessidades e preferências do usuário e elabore um cardápio alimentar adaptado às metas e restrições individuais;
-* Desenvolver um Fórum Interativo para espaço para compartilhamento de fotos e experiências e interação entre usuários, promovendo uma rede de apoio;
-* Tornar a solução acessível para todas as faixas de renda, incentivar hábitos saudáveis sem a barreira financeira e centralizar todas as ferramentas necessárias para um estilo de vida saudável em um único aplicativo.
+✅ Centralizar três aspectos essenciais para uma vida saudável: Treinamento físico, Alimentação e Suporte comunitário;  
+✅ Desenvolver um Chatbot Inteligente que crie um plano de treino personalizado baseado nas necessidades e preferências do usuário e elabore um cardápio alimentar adaptado às metas e restrições individuais;  
+✅ Desenvolver um Fórum Interativo para espaço para compartilhamento de fotos e experiências e interação entre usuários, promovendo uma rede de apoio;  
+✅ Tornar a solução acessível para todas as faixas de renda, incentivar hábitos saudáveis sem a barreira financeira e centralizar todas as ferramentas necessárias para um estilo de vida saudável em um único aplicativo.  
 <br>
 
 ## Entregas
