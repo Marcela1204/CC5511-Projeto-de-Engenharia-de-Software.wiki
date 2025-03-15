@@ -4,7 +4,6 @@
 ## PROJETO DE ENGENHARIA DE SOFTWARE
 
 </div>
-<br>
 
 ## Introdução
 Projeto criado por:
@@ -16,31 +15,77 @@ Projeto criado por:
 
 * Link do git hub: https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software
 * Link do git hub2: https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software.git
-
-### Apresentação do problema
-O problema apresentado envolve a
 <br>
 
-### Objetivos
-*  
-* 
-* 
+## Apresentação do problema
+### 🌍 O Novo Cenário do Mercado Fitness 🚀  
+No mundo pós-pandemia, o mercado fitness evoluiu rapidamente, tornando-se mais competitivo e impulsionado pelas inovações tecnológicas da nova geração. Mas ser saudável vai muito além de apenas se matricular em uma academia. 💪
+A verdadeira transformação exige uma abordagem holística, que une:  
+✅ Treinamento físico 🏋️‍♂️  
+✅ Alimentação equilibrada 🥗  
+✅ Suporte comunitário 🤝  
 
-## Metodologia
-### Entregas
-1. [Modelagem do processo de negócio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/Entrega-1-%E2%80%90-Modelagem-do-Processo-de-Neg%C3%B3cio) 
-2. [Requisitos de Software e Protótipo](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/Entrega-2-%E2%80%90-Requisitos-de-Software-e-Prot%C3%B3tipos)
+Nosso objetivo? Eliminar barreiras financeiras e tornar o estilo de vida saudável acessível a todos! 🌱
+
+### 📈 O Crescimento do Mercado Fitness 🌟  
+O consumo de produtos e serviços desse movimento tem crescido exponencialmente nos últimos anos! 🚀
+De acordo com o estudo do Itaú Unibanco _(Veja Negócios, 2023)_, em 2023 houve um aumento impressionante de:  
+📊 35% no valor transacionado 🏦💰  
+📊 32% no volume de transações 🛒📈  
+
+Esses números refletem a transformação do setor e o crescente interesse por um estilo de vida mais saudável.
+> “Considerando categorias nas quais as transações são efetuadas tanto com cartão quanto com Pix, o maior crescimento foi com gastos de suplementação, uma alta de 35,4% no valor transacionado e de 32,8% em quantidade de transações. Já as redes de academias tiveram crescimento de 27,7% em volume e de 25% na quantidade de transações. O segmento de moda esportiva teve um leve recuo de -1,5% em volume e de -6,4% em transações”.
+>
+> — [Veja Negócios, 2023]
+
+### 🌍 Diversidade no Mercado Fitness: Gerações e Acessibilidade 💪  
+O público fitness é cada vez mais diversificado, abrangendo diferentes faixas de renda e gerações. Essa variedade impulsiona a evolução do setor e reforça a importância da saúde e bem-estar no dia a dia. 🌱✨  
+
+📊 Geração Z em destaque!  
+Aqueles nascidos entre os anos 1990 e 2010 lideram o crescimento do setor:  
+🔹 +65% no gasto total 🏋️‍♂️💸  
+🔹 +58,7% no volume de transações 📈  
+
+💰 Acessibilidade em alta!  
+Pessoas com renda de até um salário mínimo também intensificaram sua participação:  
+🔸 +36% de consumo em comparação a 2022 💳🔥
+
+Esses números mostram um movimento inclusivo e em expansão, tornando o estilo de vida fitness mais acessível a todos. [_Fonte: Veja Negócios, 2023]_
+
+### 🚀 Tecnologia & Fitness: A Evolução do Treino Inteligente 💡  
+O impacto da tecnologia no setor fitness é inegável! 📲🔥 O uso de dispositivos inteligentes para monitoramento de treinos e saúde tornou-se essencial para o desenvolvimento corporal e a performance.  
+
+📊 Tendências do momento! De acordo com o ACSM (Colégio Americano de Medicina do Esporte), os wearables, smartwatches e monitores cardíacos estão entre as três principais tendências do setor fitness! 🎯📈 _[Veja Saúde, 2024]_  
+
+💡 Muito além do monitoramento!  
+Essas tecnologias não apenas acompanham os exercícios, mas também promovem:  
+✅ Personalização do treino 🏋️‍♂️  
+✅ Interação entre usuários 🤝  
+✅ Maior sociabilidade no universo fitness 🌎  
+
+📢 Como destaca o cardiologista Leandro Costa, do Hospital Alemão Oswaldo Cruz, o avanço dessas ferramentas está revolucionando a forma como nos conectamos com a saúde! ❤️💪  
+> “A tecnologia vestível, os wearables, vem para revolucionar toda a questão de entendimento da saúde pessoal. O monitoramento contínuo permite que o usuário tenha uma condição melhor de autocuidado e entendimento da avaliação dos sinais vitais, da capacidade e volume de treino e prescrição da atividade física, bem como o acompanhamento de seus hábitos de sono, dieta, ingestão de água, estresse e até ciclo menstrual.”
+>
+> — [Veja Saúde, 2024]
+<br>
+
+## Objetivos
+* Centralizar três aspectos essenciais para uma vida saudável: Treinamento físico, Alimentação e Suporte comunitário;
+* Desenvolver um Chatbot Inteligente que crie um plano de treino personalizado baseado nas necessidades e preferências do usuário e elabore um cardápio alimentar adaptado às metas e restrições individuais;
+* Desenvolver um Fórum Interativo para espaço para compartilhamento de fotos e experiências e interação entre usuários, promovendo uma rede de apoio;
+* Tornar a solução acessível para todas as faixas de renda, incentivar hábitos saudáveis sem a barreira financeira e centralizar todas as ferramentas necessárias para um estilo de vida saudável em um único aplicativo.
+<br>
+
+## Entregas
+1. [Modelagem do processo de negócio]() 
+2. [Requisitos de Software e Protótipo]()
 3.
 4.
+5.
+6.
+7.
+8.
+<br>
 
-### Materiais Utilizados
-- 
-- 
-- 
-
-### Métodos
+## Métodos
 #### Como o projeto foi desenvolvido?
-
-## Conclusão
-
-
