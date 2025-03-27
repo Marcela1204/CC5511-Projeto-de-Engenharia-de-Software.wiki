@@ -83,20 +83,20 @@ Essas tecnologias não apenas acompanham os exercícios, mas também promovem:
 <br>
 
 ## Entregas  
-[1. Modelagem do Processo de Negócio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.-Modelagem-do-Processo-de-Neg%C3%B3cio)
-[1.1. Detalhamento do processo 1: Registro de Usuário](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.1.-Detalhamento-do-processo-1:-Registro-de-Usu%C3%A1rio)
-[1.2 Detalhamento do processo 2: Customização de Perfil de Usuário](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.2-Detalhamento-do-processo-2:-Customiza%C3%A7%C3%A3o-de-Perfil-de-Usu%C3%A1rio)
-[1.3. Detalhamento do processo 3: Personalização dos Planos ao Cliente](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.3.-Detalhamento-do-processo-3:-Personaliza%C3%A7%C3%A3o-dos-Planos-ao-Cliente)
-[1.4. Detalhamento do processo 4: Monitoramento e Análise de Desempenho](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.4.-Detalhamento-do-processo-4:-Monitoramento-e-An%C3%A1lise-de-Desempenho)
-[1.5. Detalhamento do processo 5: Compartilhamento de Conteúdo Informações Social Media](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.5.-Detalhamento-do-processo-5:-Compartilhamento-de-Conte%C3%BAdo-Informa%C3%A7%C3%B5es-Social-Media)
-[2. Processo de Software](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/2.-Processo-de-Software)
-[3. Técnica de Coleta de Requisitos](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/3.-T%C3%A9cnica-de-Coleta-de-Requisitos)
-[4. Requisitos Funcionais](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.-Requisitos-Funcionais)
-[4.1. Requisitos Não Funcionais](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.1.-Requisitos-N%C3%A3o-Funcionais)
-[4.2. Regras de negócio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.2.-Regras-de-neg%C3%B3cio)
-[4.3. Stakeholders do software](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.3.-Stakeholders-do-software)
-[4.4. Protótipo](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.4.-Prot%C3%B3tipo)
-[5. História do Usuário](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/5.-Hist%C3%B3ria-do-Usu%C3%A1rio)
+[1. Modelagem do Processo de Negócio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.-Modelagem-do-Processo-de-Neg%C3%B3cio)   
+[1.1. Detalhamento do processo 1: Registro de Usuário](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.1.-Detalhamento-do-processo-1:-Registro-de-Usu%C3%A1rio)   
+[1.2 Detalhamento do processo 2: Customização de Perfil de Usuário](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.2-Detalhamento-do-processo-2:-Customiza%C3%A7%C3%A3o-de-Perfil-de-Usu%C3%A1rio)   
+[1.3. Detalhamento do processo 3: Personalização dos Planos ao Cliente](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.3.-Detalhamento-do-processo-3:-Personaliza%C3%A7%C3%A3o-dos-Planos-ao-Cliente)   
+[1.4. Detalhamento do processo 4: Monitoramento e Análise de Desempenho](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.4.-Detalhamento-do-processo-4:-Monitoramento-e-An%C3%A1lise-de-Desempenho)   
+[1.5. Detalhamento do processo 5: Compartilhamento de Conteúdo Informações Social Media](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/1.5.-Detalhamento-do-processo-5:-Compartilhamento-de-Conte%C3%BAdo-Informa%C3%A7%C3%B5es-Social-Media)   
+[2. Processo de Software](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/2.-Processo-de-Software)   
+[3. Técnica de Coleta de Requisitos](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/3.-T%C3%A9cnica-de-Coleta-de-Requisitos)   
+[4. Requisitos Funcionais](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.-Requisitos-Funcionais)   
+[4.1. Requisitos Não Funcionais](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.1.-Requisitos-N%C3%A3o-Funcionais)   
+[4.2. Regras de negócio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.2.-Regras-de-neg%C3%B3cio)   
+[4.3. Stakeholders do software](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.3.-Stakeholders-do-software)   
+[4.4. Protótipo](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.4.-Prot%C3%B3tipo)   
+[5. História do Usuário](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/5.-Hist%C3%B3ria-do-Usu%C3%A1rio)   
 <br>
 
 ## Métodos
