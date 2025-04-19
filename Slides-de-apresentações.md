@@ -4,6 +4,8 @@
 
 ## Entrega 2: Requisitos de software e Protótipos
 
+[Primeira parte: 15/04](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/blob/main/C.M.B_2pdf)
+
 
 ## Entrega 3: 
 
