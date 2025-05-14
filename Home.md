@@ -97,6 +97,11 @@ Essas tecnologias não apenas acompanham os exercícios, mas também promovem:
 [4.3. Stakeholders do software](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.3.-Stakeholders-do-software)   
 [4.4. Protótipo](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/4.4.-Prot%C3%B3tipo)   
 [5. História do Usuário](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/5.-Hist%C3%B3ria-do-Usu%C3%A1rio)   
+[6. Diagrama de Caso de Uso](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/6.-Diagrama-de-Caso-de-Uso)   
+[6.1. Diagrama de Contexto](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/6.1.-Diagrama-de-Contexto)   
+[7. Modelagem de Domínio](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/7.-Modelagem-de-Dom%C3%ADnio)   
+[8. Projeto de Arquitetura](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/8.-Projeto-de-Arquitetura)   
+[Slides de apresentações](https://github.com/Marcela1204/CC5511-Projeto-de-Engenharia-de-Software/wiki/Slides-de-apresenta%C3%A7%C3%B5es)   
 <br>
 
 ## Métodos
